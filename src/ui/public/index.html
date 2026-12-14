@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <title>Snully</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><img src="/icon.svg" alt="" class="brand-mark"><span class="brand-name">Snully</span><span class="brand-ver" id="brand-ver"></span></div>
+      <nav id="nav" class="nav" aria-label="Pages"></nav>
+      <div class="side-foot" id="conn-pill"></div>
+    </aside>
+    <main class="main">
+      <div class="page">
+        <div class="page-head">
+          <div class="grow"><div class="crumb" id="page-crumb"></div><h1 id="page-title">Home</h1><p id="page-sub" class="muted"></p></div>
+          <div id="page-actions" class="actions"></div>
+        </div>
+        <section id="view" class="view"></section>
+      </div>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/icons.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
